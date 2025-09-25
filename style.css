@@ -1,0 +1,31 @@
+
+body{
+    background: #2A5D5A;
+}
+
+.led{
+    background: #311313;
+    width: 400px;
+    height: 400;
+    margin: 36px auto;
+    padding: 19px;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+.stol{
+    background-color: black;
+border: solid red;}
+.lang{
+    width: 896;
+height: 548;
+top: 238px;
+left: 272px;
+opacity: 1;
+background: #1FE8B7;
+
+}
+.alt{
+    background: #1FE8B7;
+}
